@@ -1,0 +1,28 @@
+# General
+.DS_Store
+node_modules/
+.vscode/
+.idea/
+*.log
+*.class
+*.jar
+*.war
+*.iml
+.gradle/
+/build/
+/out/
+
+# Flutter
+**/build/
+**/ios/Flutter/Flutter.framework
+**/android/.gradle/
+**/.dart_tool/
+**/.packages
+**/pubspec.lock
+
+# Java
+target/
+
+# Python
+__pycache__/
+*.pyc
